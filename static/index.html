@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LexiRAG - Enterprise Contract Analysis</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="app-sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fa-solid fa-scale-balanced logo-icon"></i>
+                    <h2>Lexi<span>RAG</span></h2>
+                </div>
+                <p class="tagline">Enterprise Legal Agent</p>
+            </div>
+            
+            <div class="sidebar-scroll">
+                <!-- Tenant Configuration Panel -->
+                <div class="config-section card">
+                    <h3><i class="fa-solid fa-shield-halved"></i> Security Context</h3>
+                    <div class="form-group">
+                        <label for="connection-id">Connection ID (Tenant)</label>
+                        <input type="text" id="connection-id" value="tenant_acme" placeholder="Enter connection_id">
+                    </div>
+                    <div class="form-group">
+                        <label for="user-roles">User Roles / Permissions</label>
+                        <input type="text" id="user-roles" value="LEGAL_DEPT" placeholder="Comma separated roles">
+                    </div>
+                    <button id="save-context-btn" class="btn btn-secondary">Apply Security</button>
+                </div>
+
+                <!-- Document Ingestion Panel -->
+                <div class="upload-section card">
+                    <h3><i class="fa-solid fa-cloud-arrow-up"></i> Ingest Contract</h3>
+                    <div class="upload-area" id="drop-zone">
+                        <input type="file" id="file-input" accept=".pdf,.docx,.doc,.md,.markdown,.txt" style="display: none;">
+                        <i class="fa-solid fa-file-contract upload-icon"></i>
+                        <p>Click or drag file to upload</p>
+                        <span class="file-name-label" id="file-name-display">No file selected</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="upload-permissions">Allowed Roles</label>
+                        <input type="text" id="upload-permissions" value="LEGAL_DEPT, OWNER" placeholder="Roles e.g. OWNER, LEGAL_DEPT">
+                    </div>
+                    <button id="upload-btn" class="btn btn-primary" disabled><i class="fa-solid fa-bolt"></i> Process Document</button>
+                </div>
+
+                <!-- Contract List -->
+                <div class="contracts-list-section card">
+                    <h3><i class="fa-solid fa-folder-closed"></i> Active Contracts</h3>
+                    <div class="contracts-list" id="contracts-list">
+                        <div class="loading-placeholder">Loading contracts...</div>
+                    </div>
+                </div>
+
+                <!-- Evaluation Panel -->
+                <div class="eval-section card">
+                    <h3><i class="fa-solid fa-vials"></i> Evaluation Suite</h3>
+                    <p class="section-desc">Run standard 100 QA golden test set validation.</p>
+                    <button id="run-eval-btn" class="btn btn-accent"><i class="fa-solid fa-play"></i> Run Golden Test Set</button>
+                    <div class="eval-results" id="eval-results-container" style="display: none;">
+                        <div class="metrics-grid">
+                            <div class="metric-card">
+                                <span class="metric-val" id="metric-precision">0.0%</span>
+                                <span class="metric-lbl">Precision</span>
+                            </div>
+                            <div class="metric-card">
+                                <span class="metric-val" id="metric-leak">0.0%</span>
+                                <span class="metric-lbl">Leak Rate</span>
+                            </div>
+                            <div class="metric-card">
+                                <span class="metric-val" id="metric-latency">0ms</span>
+                                <span class="metric-lbl">Avg Latency</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Panel -->
+        <main class="chat-container">
+            <header class="chat-header">
+                <div class="active-context-info">
+                    <span class="badge badge-tenant" id="active-tenant-badge">Tenant: tenant_acme</span>
+                    <span class="badge badge-roles" id="active-roles-badge">Roles: LEGAL_DEPT</span>
+                </div>
+                <div class="header-actions">
+                    <button id="clear-chat-btn" class="btn-icon" title="Clear Chat"><i class="fa-solid fa-trash-can"></i></button>
+                </div>
+            </header>
+
+            <div class="chat-messages" id="chat-messages">
+                <div class="message system-message">
+                    <div class="avatar"><i class="fa-solid fa-robot"></i></div>
+                    <div class="message-content">
+                        <h3>Welcome to LexiRAG</h3>
+                        <p>I am your enterprise-grade legal assistant. I analyze corporate contracts and provide answers with precise, clause-level citations.</p>
+                        <p>Configure the <strong>Security Context</strong> in the sidebar, ingest your documents, or run the <strong>Golden Test Set</strong> evaluation to see me in action.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="input-wrapper">
+                    <textarea id="chat-input" placeholder="Ask a question about the active contracts..." rows="1"></textarea>
+                    <button id="send-btn" class="btn-send"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+                <p class="input-note">LexiRAG adheres strictly to grounded retrieval. No information is generated outside retrieved contract boundaries.</p>
+            </div>
+        </main>
+
+        <!-- Citation Detail Drawer -->
+        <aside class="citation-drawer" id="citation-drawer">
+            <div class="drawer-header">
+                <h3><i class="fa-solid fa-quote-left"></i> Citation Inspector</h3>
+                <button id="close-drawer-btn" class="btn-icon"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="drawer-content" id="drawer-content">
+                <div class="empty-drawer">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    <p>Click on a citation in the chat to view the source contract clause details.</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

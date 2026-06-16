@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+.eggs/
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Database & Vector Index (runtime artifacts)
+data/legal_rag.db
+data/faiss_index
+data/audit_trail.log
+data/evaluation_report.json
+data/uploads/
+
+# Environment secrets (NEVER commit API keys)
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage

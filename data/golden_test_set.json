@@ -1,0 +1,1152 @@
+[
+  {
+    "id": "acme_q_1",
+    "query": "Could you explain: What is the definition of confidential information under the Acme NDA? (v1)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_2",
+    "query": "Please tell me: How is confidential information defined in the contract? (v2)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_3",
+    "query": "Check this: Does confidential information include code or customer data? (v3)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_4",
+    "query": "I need to know: Under what section is proprietary information defined? (v4)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_5",
+    "query": "What items are considered confidential by Acme and Beta? (v5)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_6",
+    "query": "Could you explain: What are the exceptions to the confidentiality obligations? (v6)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_7",
+    "query": "Please tell me: When is information not considered confidential under this agreement? (v7)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_8",
+    "query": "Check this: Does confidentiality apply to publicly known information? (v8)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_9",
+    "query": "I need to know: Is independently developed information excluded from confidentiality? (v9)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_10",
+    "query": "Can I share information that I already possessed before signing? (v10)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_11",
+    "query": "Could you explain: What are the obligations of the receiving party under Section 4? (v11)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_12",
+    "query": "Please tell me: How must Beta protect the confidential information? (v12)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_13",
+    "query": "Check this: Can Beta disclose the information to subcontractors? (v13)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_14",
+    "query": "I need to know: What degree of care is required to protect confidential materials? (v14)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_15",
+    "query": "Is the receiving party restricted in how they use the information? (v15)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_16",
+    "query": "Could you explain: What is the term of the Acme NDA? (v16)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "acme_q_17",
+    "query": "Please tell me: When does the mutual NDA terminate? (v17)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "acme_q_18",
+    "query": "Check this: How long do the confidentiality obligations survive after termination? (v18)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "acme_q_19",
+    "query": "I need to know: How many years is the contract active from the effective date? (v19)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "acme_q_20",
+    "query": "What is the notice period required to terminate the Acme agreement? (v20)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "acme_q_21",
+    "query": "Could you explain: How many days do we have to return or destroy confidential materials? (v21)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 6",
+    "expected_clause_type": "general"
+  },
+  {
+    "id": "acme_q_22",
+    "query": "Please tell me: What happens to the materials upon written request by the disclosing party? (v22)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 6",
+    "expected_clause_type": "general"
+  },
+  {
+    "id": "acme_q_23",
+    "query": "Check this: Does Section 6 require a certification of destruction? (v23)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 6",
+    "expected_clause_type": "general"
+  },
+  {
+    "id": "acme_q_24",
+    "query": "I need to know: What is the timeline for returning Acme physical materials? (v24)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 6",
+    "expected_clause_type": "general"
+  },
+  {
+    "id": "acme_q_25",
+    "query": "Can I keep electronic copies of the files after termination? (v25)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 6",
+    "expected_clause_type": "general"
+  },
+  {
+    "id": "acme_q_26",
+    "query": "Could you explain: Where will disputes be resolved under the Acme agreement? (v26)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 7",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "acme_q_27",
+    "query": "Please tell me: What is the governing law of the Acme NDA? (v27)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "General",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "acme_q_28",
+    "query": "Check this: Which courts have jurisdiction over Acme NDA conflicts? (v28)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 7",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "acme_q_29",
+    "query": "I need to know: Where is the jurisdiction for Beta and Acme? (v29)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "General",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "acme_q_30",
+    "query": "Do the parties consent to personal jurisdiction in Wilmington, Delaware? (v30)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 7",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "acme_q_31",
+    "query": "Could you explain: What is the definition of confidential information under the Acme NDA? (v31)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_32",
+    "query": "Please tell me: How is confidential information defined in the contract? (v32)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_33",
+    "query": "Check this: Does confidential information include code or customer data? (v33)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_34",
+    "query": "I need to know: Under what section is proprietary information defined? (v34)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_35",
+    "query": "What items are considered confidential by Acme and Beta? (v35)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 2",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_36",
+    "query": "Could you explain: What are the exceptions to the confidentiality obligations? (v36)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_37",
+    "query": "Please tell me: When is information not considered confidential under this agreement? (v37)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_38",
+    "query": "Check this: Does confidentiality apply to publicly known information? (v38)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_39",
+    "query": "I need to know: Is independently developed information excluded from confidentiality? (v39)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_40",
+    "query": "Can I share information that I already possessed before signing? (v40)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 3",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_41",
+    "query": "Could you explain: What are the obligations of the receiving party under Section 4? (v41)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_42",
+    "query": "Please tell me: How must Beta protect the confidential information? (v42)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_43",
+    "query": "Check this: Can Beta disclose the information to subcontractors? (v43)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_44",
+    "query": "I need to know: What degree of care is required to protect confidential materials? (v44)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_45",
+    "query": "Is the receiving party restricted in how they use the information? (v45)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 4",
+    "expected_clause_type": "confidentiality"
+  },
+  {
+    "id": "acme_q_46",
+    "query": "Could you explain: What is the term of the Acme NDA? (v46)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "acme_q_47",
+    "query": "Please tell me: When does the mutual NDA terminate? (v47)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "acme_q_48",
+    "query": "Check this: How long do the confidentiality obligations survive after termination? (v48)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "acme_q_49",
+    "query": "I need to know: How many years is the contract active from the effective date? (v49)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "acme_q_50",
+    "query": "What is the notice period required to terminate the Acme agreement? (v50)",
+    "connection_id": "tenant_acme",
+    "user_roles": [
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "acme_nda",
+    "expected_section": "Section 5",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "omega_q_1",
+    "query": "Could you explain: What is the payment term for Zeta Systems under the contract? (v1)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_2",
+    "query": "Please tell me: When are invoices due to be paid by Zeta? (v2)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_3",
+    "query": "Check this: Does Omega charge interest on late payments? (v3)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_4",
+    "query": "I need to know: What is the late payment interest rate for invoices? (v4)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_5",
+    "query": "Are prices listed in US Dollars or Euros? (v5)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_6",
+    "query": "Could you explain: How long is the initial term of the Master Services Agreement? (v6)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 3",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "omega_q_7",
+    "query": "Please tell me: When does the agreement commence? (v7)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 3",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "omega_q_8",
+    "query": "Check this: What is the duration of the Omega agreement's initial term? (v8)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 3",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "omega_q_9",
+    "query": "I need to know: Does the agreement automatically renew? (v9)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 4",
+    "expected_clause_type": "auto_renewal"
+  },
+  {
+    "id": "omega_q_10",
+    "query": "What is the renewal policy of the Omega services agreement? (v10)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 4",
+    "expected_clause_type": "auto_renewal"
+  },
+  {
+    "id": "omega_q_11",
+    "query": "Could you explain: How many days notice is required to prevent auto-renewal? (v11)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 4",
+    "expected_clause_type": "auto_renewal"
+  },
+  {
+    "id": "omega_q_12",
+    "query": "Please tell me: Under what conditions does the contract renew for another year? (v12)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 4",
+    "expected_clause_type": "auto_renewal"
+  },
+  {
+    "id": "omega_q_13",
+    "query": "Check this: What are the intellectual property indemnification obligations of Omega? (v13)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 5",
+    "expected_clause_type": "indemnification"
+  },
+  {
+    "id": "omega_q_14",
+    "query": "I need to know: Who defends third-party infringement claims under Section 5? (v14)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 5",
+    "expected_clause_type": "indemnification"
+  },
+  {
+    "id": "omega_q_15",
+    "query": "Does Zeta need to notify Omega of patent infringement claims? (v15)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 5",
+    "expected_clause_type": "indemnification"
+  },
+  {
+    "id": "omega_q_16",
+    "query": "Could you explain: What is Omega's obligation if services infringe a trade secret? (v16)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 5",
+    "expected_clause_type": "indemnification"
+  },
+  {
+    "id": "omega_q_17",
+    "query": "Please tell me: What is the limitation of liability under the contract? (v17)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_18",
+    "query": "Check this: Does the liability cap apply to breach of confidentiality? (v18)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_19",
+    "query": "I need to know: What is the aggregate liability ceiling for Omega and Zeta? (v19)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_20",
+    "query": "Is indemnification excluded from the limitation of liability? (v20)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_21",
+    "query": "Could you explain: How is the maximum liability computed under Section 6? (v21)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_22",
+    "query": "Please tell me: What state's governing law applies to the Omega agreement? (v22)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 7",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "omega_q_23",
+    "query": "Check this: How are disputes governed in the Omega MSA? (v23)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 7",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "omega_q_24",
+    "query": "I need to know: Does New York law govern the services agreement? (v24)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 7",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "omega_q_25",
+    "query": "What is the payment term for Zeta Systems under the contract? (v25)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_26",
+    "query": "Could you explain: When are invoices due to be paid by Zeta? (v26)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_27",
+    "query": "Please tell me: Does Omega charge interest on late payments? (v27)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_28",
+    "query": "Check this: What is the late payment interest rate for invoices? (v28)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_29",
+    "query": "I need to know: Are prices listed in US Dollars or Euros? (v29)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_30",
+    "query": "How long is the initial term of the Master Services Agreement? (v30)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 3",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "omega_q_31",
+    "query": "Could you explain: When does the agreement commence? (v31)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 3",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "omega_q_32",
+    "query": "Please tell me: What is the duration of the Omega agreement's initial term? (v32)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 3",
+    "expected_clause_type": "termination"
+  },
+  {
+    "id": "omega_q_33",
+    "query": "Check this: Does the agreement automatically renew? (v33)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 4",
+    "expected_clause_type": "auto_renewal"
+  },
+  {
+    "id": "omega_q_34",
+    "query": "I need to know: What is the renewal policy of the Omega services agreement? (v34)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 4",
+    "expected_clause_type": "auto_renewal"
+  },
+  {
+    "id": "omega_q_35",
+    "query": "How many days notice is required to prevent auto-renewal? (v35)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 4",
+    "expected_clause_type": "auto_renewal"
+  },
+  {
+    "id": "omega_q_36",
+    "query": "Could you explain: Under what conditions does the contract renew for another year? (v36)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 4",
+    "expected_clause_type": "auto_renewal"
+  },
+  {
+    "id": "omega_q_37",
+    "query": "Please tell me: What are the intellectual property indemnification obligations of Omega? (v37)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 5",
+    "expected_clause_type": "indemnification"
+  },
+  {
+    "id": "omega_q_38",
+    "query": "Check this: Who defends third-party infringement claims under Section 5? (v38)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 5",
+    "expected_clause_type": "indemnification"
+  },
+  {
+    "id": "omega_q_39",
+    "query": "I need to know: Does Zeta need to notify Omega of patent infringement claims? (v39)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 5",
+    "expected_clause_type": "indemnification"
+  },
+  {
+    "id": "omega_q_40",
+    "query": "What is Omega's obligation if services infringe a trade secret? (v40)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 5",
+    "expected_clause_type": "indemnification"
+  },
+  {
+    "id": "omega_q_41",
+    "query": "Could you explain: What is the limitation of liability under the contract? (v41)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_42",
+    "query": "Please tell me: Does the liability cap apply to breach of confidentiality? (v42)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_43",
+    "query": "Check this: What is the aggregate liability ceiling for Omega and Zeta? (v43)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_44",
+    "query": "I need to know: Is indemnification excluded from the limitation of liability? (v44)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_45",
+    "query": "How is the maximum liability computed under Section 6? (v45)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 6",
+    "expected_clause_type": "limitation_of_liability"
+  },
+  {
+    "id": "omega_q_46",
+    "query": "Could you explain: What state's governing law applies to the Omega agreement? (v46)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 7",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "omega_q_47",
+    "query": "Please tell me: How are disputes governed in the Omega MSA? (v47)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 7",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "omega_q_48",
+    "query": "Check this: Does New York law govern the services agreement? (v48)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 7",
+    "expected_clause_type": "governing_law"
+  },
+  {
+    "id": "omega_q_49",
+    "query": "I need to know: What is the payment term for Zeta Systems under the contract? (v49)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  },
+  {
+    "id": "omega_q_50",
+    "query": "When are invoices due to be paid by Zeta? (v50)",
+    "connection_id": "tenant_omega",
+    "user_roles": [
+      "FINANCE_DEPT",
+      "LEGAL_DEPT"
+    ],
+    "expected_contract_id": "omega_services_agreement",
+    "expected_section": "Section 2",
+    "expected_clause_type": "payment_terms"
+  }
+]
